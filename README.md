@@ -1,5 +1,7 @@
 # Jeremiah Davies
 
+[jeremiahdavies.com](https://jeremiahdavies.com/) · [LinkedIn](https://www.linkedin.com/in/jeremiahdavies/)
+
 I'm a financial services consultant and former FDIC bank examiner. I build tools for financial analysis, AI evaluation, and workflow automation.
 
 One habit I picked up examining banks is asking **what evidence supports this conclusion?** That question shapes how I build software. I want an analyst to be able to trace a number back to its source and see when the evidence is too thin to draw a comparison.
