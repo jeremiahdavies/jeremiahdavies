@@ -6,7 +6,7 @@ One habit I picked up examining banks is asking **what evidence supports this co
 
 ## Selected projects
 
-### [Aevum](https://github.com/jeremiahdavies/fitbit-air-toolkit)
+### [Aevum](https://github.com/jeremiahdavies/fitbit-air-toolkit) - Fitbit Air Toolkit and Dashboard
 
 Did I lift more on split squats in the second half of the year? Aevum brings together training logs, wearable data, body composition, and lab results. The dashboard calculates the changes, and AI helps select which findings to highlight. In the live demo, you can follow each claim back to the charts and compare both periods using synthetic data.
 
