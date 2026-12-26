@@ -8,6 +8,14 @@ One habit I picked up examining banks is asking **what evidence supports this co
 
 ## Selected projects
 
+### [Tiruva Bank Research](https://github.com/jeremiahdavies/tiruva-bank-research)
+
+What would I want to know before meeting with a bank's management team? Tiruva uses live public FDIC data to build five-quarter financial briefs, identify material developments, and link each observation back to dated evidence. General Discovery and Credit Risk Review prioritize different aspects of the same underlying facts.
+
+[Explore the live application](https://tiruva.io/) · [Source code and methodology](https://github.com/jeremiahdavies/tiruva-bank-research#readme)
+
+The public MVP provides factual research. AI-assisted meeting preparation is still undergoing validation.
+
 ### [Aevum](https://github.com/jeremiahdavies/fitbit-air-toolkit) - Fitbit Air Toolkit and Dashboard
 
 Did I lift more on split squats in the second half of the year? Aevum brings together training logs, wearable data, body composition, and lab results. The dashboard calculates the changes, and AI helps select which findings to highlight. In the live demo, you can follow each claim back to the charts and compare both periods using synthetic data.
@@ -26,6 +34,3 @@ A Cloudflare Worker that verifies incoming email webhooks, classifies replies wi
 
 [Try the offline demo](https://github.com/jeremiahdavies/listkit-ai-reply-router#quickstart)
 
-## Currently building
-
-A bank research assistant that uses public FDIC data to surface changes in a bank's financials and help analysts prepare questions for management.
